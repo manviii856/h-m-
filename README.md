@@ -151,6 +151,9 @@ The dataset source and licence should be verified and acknowledged before final 
 - Regression results depend on the selected variables and modelling assumptions.
 - The current regression model analyses transaction price rather than directly forecasting sales revenue or sales volume.
 
+- kaggle dataset linkm:- https://www.kaggle.com/datasets/bernaded/hnm-dataset
+  
+
 ## Conclusion
 
 This project demonstrates the application of Python and SQL in retail business analytics. By combining data cleaning, exploratory analysis, database queries, visualisation, and regression modelling, the project aims to convert retail data into useful business insights.
